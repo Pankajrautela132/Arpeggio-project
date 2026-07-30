@@ -1,0 +1,10 @@
+/* main{
+    height: 100vh;
+    width: 100%;
+    background-color: rgb(24, 24, 24);
+} */
+.black_bg {
+    height: 200vh;
+    width: 100%;
+    background-color: black;
+}
